@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | NEXUS GAMING LOUNGE</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pricing-grid {
+            margin-top: 60px;
+        }
+
+        .price-card {
+            padding: 50px 30px;
+            text-align: center;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .price-card.popular {
+            border: 1px solid var(--accent-cyan);
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .popular-tag {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent-cyan);
+            color: black;
+            padding: 5px 15px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            border-radius: 20px;
+            text-transform: uppercase;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .price-value {
+            font-size: 3rem;
+            font-family: 'Orbitron', sans-serif;
+            margin: 20px 0;
+            color: white;
+        }
+
+        .price-value span {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 30px 0;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .features-list li {
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            color: var(--accent-cyan);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="scrolled">
+        <div class="container">
+            <a href="index.html" class="logo"><span>[N]</span> NEXUS | GAMING LOUNGE</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">M</div>
+        </div>
+    </nav>
+
+    <section class="section-padding container" style="margin-top: 80px;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h1 class="reveal">Pro Memberships</h1>
+            <p class="reveal" style="color: var(--text-secondary); margin-top: 20px;">Unlock exclusive benefits and join
+                the elite nexus of pro gamers.</p>
+        </div>
+
+        <div class="grid-3 pricing-grid">
+            <!-- Hourly Access -->
+            <div class="glass price-card reveal">
+                <h3 style="color: var(--text-secondary);">Hourly Access</h3>
+                <div class="price-value">$15<span>/hr</span></div>
+                <ul class="features-list">
+                    <li>Ultra-Performance PC Access</li>
+                    <li>240Hz Pro Monitors</li>
+                    <li>Standard Peripheral Kit</li>
+                    <li>Complimentary High-Speed WiFi</li>
+                </ul>
+                <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+            </div>
+
+            <!-- Elite Monthly -->
+            <div class="glass price-card popular reveal">
+                <div class="popular-tag">Most Popular</div>
+                <h3 style="color: var(--accent-cyan);">Elite Monthly</h3>
+                <div class="price-value">$199<span>/mo</span></div>
+                <ul class="features-list">
+                    <li>Unlimited Gaming Hours</li>
+                    <li>Priority Station Booking</li>
+                    <li>Custom Peripheral Storage</li>
+                    <li>Member-Only Tournaments</li>
+                    <li>15% Discount on Snacks & Drinks</li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="width: 100%;">Join Elite</a>
+            </div>
+
+            <!-- Pro Annual -->
+            <div class="glass price-card reveal">
+                <h3 style="color: var(--accent-violet);">Pro Annual</h3>
+                <div class="price-value">$1,800<span>/yr</span></div>
+                <ul class="features-list">
+                    <li>All Monthly Benefits</li>
+                    <li>Private VIP Lounge Access</li>
+                    <li>Personalized Gear Setup</li>
+                    <li>Beta Test New Hardware</li>
+                    <li>1 Guest Pass Per Month</li>
+                    <li>Dedicated 1Gbps Port</li>
+                </ul>
+                <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Go Pro</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding"
+        style="background: rgba(125, 0, 255, 0.05); border-top: 1px solid var(--glass-border);">
+        <div class="container" style="text-align: center;">
+            <h2 class="reveal" style="margin-bottom: 30px;">Corporate & Team Packages</h2>
+            <p class="reveal" style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px;">
+                Looking for a professional training ground for your esports team or a unique corporate event? We offer
+                customized packages tailored to your needs.
+            </p>
+            <a href="contact.html" class="btn btn-secondary reveal">Inquire for Teams</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><span>[N]</span> NEXUS</a>
+                    <p>The premier luxury gaming lounge for the modern esports athlete.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="games.html">Games</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Location</h4>
+                    <p style="color: var(--text-secondary);">123 Tech Avenue<br>Cyber District, CA 90210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NEXUS GAMING LOUNGE. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

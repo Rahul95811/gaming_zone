@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | NEXUS GAMING LOUNGE</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .exp-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 100px;
+        }
+
+        @media (max-width: 768px) {
+            .exp-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .exp-grid .glass {
+                height: 250px;
+            }
+
+            .exp-grid div:nth-child(2) {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="scrolled">
+        <div class="container">
+            <a href="index.html" class="logo"><span>[N]</span> NEXUS | GAMING LOUNGE</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">M</div>
+        </div>
+    </nav>
+
+    <section class="section-padding container mt-80">
+        <div class="text-center mb-60">
+            <h1 class="reveal" style="font-size: 3rem;">The Nexus Atmosphere</h1>
+            <p class="reveal mx-auto max-w-700 mt-20 label-secondary">
+                Every detail at Nexus is engineered for peak performance and absolute immersion.
+                From sound acoustics to air quality, we've redefined what it means to play.
+            </p>
+        </div>
+
+        <div class="reveal exp-grid">
+            <div>
+                <h2 class="mb-20" style="color: var(--accent-cyan);">Precision Engineering</h2>
+                <p class="mb-20 label-secondary">
+                    Our stations feature custom-built rigs with liquid-cooled systems ensuring consistent performance
+                    even during 24-hour marathons. We use only pro-grade peripherals to ensure every click is registered
+                    with zero latency.
+                </p>
+                <ul class="label-secondary" style="list-style: none;">
+                    <li class="mb-10">⚡ Custom Liquid Cooling</li>
+                    <li class="mb-10">⚡ High-Performance SSR Storage</li>
+                    <li class="mb-10">⚡ Dedicated 10Gbps Fiber Network</li>
+                </ul>
+            </div>
+            <div class="glass hero-bg-small border-cyan"></div>
+        </div>
+
+        <div class="reveal exp-grid">
+            <div class="glass hero-bg-small border-violet" style="background-position: right;"></div>
+            <div>
+                <h2 class="mb-20" style="color: var(--accent-violet);">Sensory Immersion</h2>
+                <p class="mb-20 label-secondary">
+                    Experience audio like never before with our studio-grade sound isolation and 7.1 surround sound
+                    headsets. Our lounge features dynamic RGB lighting that syncs with the game's atmosphere, pulling
+                    you deeper into the digital world.
+                </p>
+                <ul class="label-secondary" style="list-style: none;">
+                    <li class="mb-10">🛡️ Soundproof Acoustic Partitioning</li>
+                    <li class="mb-10">🎧 Studio-Grade Headsets</li>
+                    <li class="mb-10">🌈 Adaptive Ambient Lighting</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-dark">
+        <div class="container text-center">
+            <h2 class="reveal mb-40">Ready to Elevate Your Game?</h2>
+            <a href="contact.html" class="btn btn-primary reveal">Book a Station</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><span>[N]</span> NEXUS</a>
+                    <p>The premier luxury gaming lounge for the modern esports athlete.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="games.html">Games</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Location</h4>
+                    <p class="label-secondary">123 Tech Avenue<br>Cyber District, CA 90210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NEXUS GAMING LOUNGE. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
